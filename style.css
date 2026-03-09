@@ -1,0 +1,393 @@
+
+body{
+
+  font-family: "Caveat", cursive;
+  font-size: larger;
+}
+
+*{
+    margin: 0;
+}
+
+.logo{
+width: 200px;
+
+}
+nav{display: flex;
+list-style:none;
+
+}
+
+
+ul{list-style: none;
+
+}
+
+header{display: flex;
+
+align-items:center ;
+justify-content: space-around;
+background-color: #756457;
+
+}
+a{ text-decoration: none;
+color: whitesmoke;
+}
+.bang{
+background-image: url(images/hero.jpg);
+width: 100%;
+height: 100vh;
+background-size: cover;
+
+}
+h1{
+    color: white;
+    padding-top: 300px;
+    text-align: center;
+
+}
+h4{
+    color: yellow;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 5px;
+    animation: omar 5s infinite  ;
+
+}
+@keyframes omar {
+    0%{
+        opacity: 0%;
+
+
+    }
+      50%{
+        opacity: 50%;
+
+    }
+    75%{
+        opacity: 75%;
+
+
+    }
+    100%{
+        opacity: 100%;
+    }
+    
+}
+.About{
+    background-color: #E4DED8;
+    width: 100%;
+    height: 100%;
+    padding-bottom: 70px;
+  
+}
+h2{
+    color: #BFAF10;
+    text-align: center;
+    font-size: 50px;
+    padding-top: 100px;
+    padding-bottom: 85px;
+
+}
+.itme{
+   
+
+    width: 40%;
+    height: 40%;
+
+    padding: 30px;
+    padding-left: 130px;
+}
+h6{
+    font-size: 30px;
+    padding-top: 59px;
+    padding-bottom: 40px;
+  
+}
+.A{
+    display: flex;
+    flex-wrap: wrap;
+
+
+}
+.akm{
+    width:40% ;
+}
+.menu{
+   
+    background-color: #403531;
+     padding-bottom: 70px;
+}
+.paper{
+    width: 22%;
+    height: 20%;
+    padding:5px 20px ;
+   border-radius: 15px;
+   
+}
+.mvp{
+    display: flex;
+    flex-wrap: wrap;
+    
+    text-align: center;
+}
+.omar{
+    border-radius: 50px;
+    transition: all 0.3s;
+}
+h3{
+    color: whitesmoke;
+    padding-bottom: 20px;
+    font-size: 30px;
+}
+.omar:hover{
+transform: scale(1.1);
+}
+.O1{
+width: 45%;
+}
+.Services{
+    width: 100%;
+    height: 100%;
+    background-color: #403531;
+    padding-bottom: 100px;
+
+
+}
+.O1{
+    width: 32%;
+   height: 18rem;
+   background-image: linear-gradient(#E1DAC5  20%  , #C1B11B  80%);
+padding: 50px;
+     border-top-left-radius:  80px;
+   
+}
+.O2{
+     width: 32%;
+    height: 18rem;
+     padding: 50px;
+     border-top-right-radius:  80px;
+        background-image: linear-gradient(#E1DAC5  20%  , #C1B11B  80%);
+}
+.O3{
+     width: 32%;
+   height: 18rem;
+   padding: 50px;
+       background-image: linear-gradient(#E1DAC5  20%  , #C1B11B  80%);
+       border-bottom-left-radius:  80px;
+}
+.O4{
+     width: 32%;
+     height: 18rem;
+     padding: 50px;
+         background-image: linear-gradient(#E1DAC5   20%  , #C1B11B    80%);
+           border-bottom-right-radius:  80px;
+  
+}
+.fan{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+
+
+}
+h5{
+    padding-top: 70px;
+    padding-left: 30px;
+    font-size: 30px;
+}
+b{
+   padding-left: 30px;
+   display: block;
+  
+}
+i{
+    color:#403531;
+}
+form{
+    width: 40%;
+}
+input{
+    width: 33rem;
+    height: 3rem;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding-top: 5px;
+}
+.name{
+    padding-left: 200px;
+    padding-top: 10px;
+}
+.Contact{
+padding-bottom: 180px;
+background-color: #E4DED8;
+}
+button{
+    border-radius: 20px;
+    width: 10rem;
+    height: 4rem;
+    margin: 60%;
+   margin-top: 35px;
+   background-color: #403531;
+   color: #BFAF10;
+   transition: all 0.3s;
+}
+iframe{
+    height: 20rem;
+    width: 40%;
+    padding-left: 10rem;
+    border-radius: 5px ;
+}
+.out{
+    display: flex;
+    flex-wrap: wrap;
+}
+.submit{
+    color: #BFAF10;
+}
+button:hover{
+transform: scale(1.1);
+}
+footer{
+    width: 100%;
+    height: 100px;
+    background-color: #403531;
+    text-align: center;
+    padding-top: 65px;
+    color: #E1DAC5;
+}
+@media screen and (max-width:1024px) {
+  
+ 
+    header{
+         display: block;
+    }
+    nav{
+       
+           display: block;
+           
+       }
+       ul{padding: 10px; margin-left: 40px;}
+    }
+   @media screen and (max-width:1024px) {
+  
+ 
+    
+    .itme{
+       
+        width: 100%;
+        
+    }
+    .akm{
+        width: 90%;
+        padding: 10px;
+    }
+
+    }
+
+       @media screen and (max-width:1024px) {
+  
+ 
+    
+    .paper{
+       text-align: center;
+        width: 70%;
+        margin-left: 100px;
+    }
+   
+    }
+
+
+
+
+
+
+
+    @media screen and (max-width:1024px) {
+  
+ 
+    .O1{
+           width: 25%;
+           height: 22%;
+              
+    }
+    .O2{
+width: 25%;
+height: 22%;
+    }
+    .o3{
+width: 25%;
+height: 22%;
+    }
+    .O4{
+width: 25%;
+height: 22%;
+    }
+ .service{
+    width: 100%;
+ }
+
+    }  
+      @media screen and (max-width:1024px) {
+  
+ 
+    form{
+           width: 90%;
+           padding: 12px;
+          
+          
+ 
+    }
+    .out{
+        display: block;
+         
+      
+    }
+    .frame{
+        width: 100%;
+       
+         padding: 20px;
+    }
+    input{
+        width: 100%;
+    }
+
+    .name{
+        width: 100%;
+        padding-left: 5%;
+    
+    }
+    button{   
+
+        margin: 40%;
+    margin-top: 35px;
+      margin-bottom: 20px;
+
+        }
+
+      
+     body{
+        margin: 0;
+     }
+     iframe{
+        width: 100%;
+        padding-left: 0px;
+        padding: 20px;
+     }
+     
+      }
+    
+
+
+  
+
+  
+ 
+    
+
+
+
+    
+
+    
